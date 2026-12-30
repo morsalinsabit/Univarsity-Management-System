@@ -1,0 +1,208 @@
+﻿namespace UniversityManagementSystem
+{
+    partial class PersonalInfoForm
+    {
+        private System.ComponentModel.IContainer components = null;
+
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null)) components.Dispose();
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        private void InitializeComponent()
+        {
+            this.btnBack = new System.Windows.Forms.Button();
+            this.lblTitle = new System.Windows.Forms.Label();
+            this.picPhoto = new System.Windows.Forms.PictureBox();
+            this.btnPicture = new System.Windows.Forms.Button();
+            this.lblTeacherID = new System.Windows.Forms.Label();
+            this.txtTeacherID = new System.Windows.Forms.TextBox();
+            this.lblName = new System.Windows.Forms.Label();
+            this.txtName = new System.Windows.Forms.TextBox();
+            this.lblDesignation = new System.Windows.Forms.Label();
+            this.txtDesignation = new System.Windows.Forms.TextBox();
+            this.lblGender = new System.Windows.Forms.Label();
+            this.cmbGender = new System.Windows.Forms.ComboBox();
+            this.lblPhone = new System.Windows.Forms.Label();
+            this.txtPhone = new System.Windows.Forms.TextBox();
+            this.lblEmail = new System.Windows.Forms.Label();
+            this.txtEmail = new System.Windows.Forms.TextBox();
+            this.lblDepartment = new System.Windows.Forms.Label();
+            this.cmbDepartment = new System.Windows.Forms.ComboBox();
+            this.btnEdit = new System.Windows.Forms.Button();
+            ((System.ComponentModel.ISupportInitialize)(this.picPhoto)).BeginInit();
+            this.SuspendLayout();
+            this.btnBack.Location = new System.Drawing.Point(10, 10);
+            this.btnBack.Name = "btnBack";
+            this.btnBack.Size = new System.Drawing.Size(44, 30);
+            this.btnBack.TabIndex = 0;
+            this.btnBack.Text = "<<";
+            this.btnBack.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold);
+            this.btnBack.BackColor = System.Drawing.Color.FromArgb(255, 255, 255);
+            this.btnBack.ForeColor = System.Drawing.Color.FromArgb(0, 0, 0);
+            this.btnBack.UseVisualStyleBackColor = false;
+            this.btnBack.Click += new System.EventHandler(this.btnBack_Click);
+            this.lblTitle.Location = new System.Drawing.Point(0, 8);
+            this.lblTitle.Name = "lblTitle";
+            this.lblTitle.Size = new System.Drawing.Size(1280, 40);
+            this.lblTitle.TabIndex = 1;
+            this.lblTitle.Text = "PERSONAL INFORMATION";
+            this.lblTitle.Font = new System.Drawing.Font("Stencil", 20F, System.Drawing.FontStyle.Regular);
+            this.lblTitle.ForeColor = System.Drawing.Color.FromArgb(0, 0, 0);
+            this.lblTitle.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.picPhoto.Location = new System.Drawing.Point(560, 60);
+            this.picPhoto.Name = "picPhoto";
+            this.picPhoto.Size = new System.Drawing.Size(160, 140);
+            this.picPhoto.TabIndex = 2;
+            this.picPhoto.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.btnPicture.Location = new System.Drawing.Point(580, 208);
+            this.btnPicture.Name = "btnPicture";
+            this.btnPicture.Size = new System.Drawing.Size(120, 30);
+            this.btnPicture.TabIndex = 3;
+            this.btnPicture.Text = "Select Picture";
+            this.btnPicture.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold);
+            this.btnPicture.BackColor = System.Drawing.Color.FromArgb(255, 255, 255);
+            this.btnPicture.ForeColor = System.Drawing.Color.FromArgb(0, 0, 0);
+            this.btnPicture.UseVisualStyleBackColor = false;
+            this.btnPicture.Click += new System.EventHandler(this.btnPicture_Click);
+            this.lblTeacherID.Location = new System.Drawing.Point(240, 260);
+            this.lblTeacherID.Name = "lblTeacherID";
+            this.lblTeacherID.Size = new System.Drawing.Size(140, 24);
+            this.lblTeacherID.TabIndex = 4;
+            this.lblTeacherID.Text = "Teacher ID :";
+            this.lblTeacherID.Font = new System.Drawing.Font("Arial", 10F, System.Drawing.FontStyle.Bold);
+            this.txtTeacherID.Location = new System.Drawing.Point(380, 260);
+            this.txtTeacherID.Name = "txtTeacherID";
+            this.txtTeacherID.Size = new System.Drawing.Size(240, 24);
+            this.txtTeacherID.TabIndex = 5;
+            this.lblName.Location = new System.Drawing.Point(240, 300);
+            this.lblName.Name = "lblName";
+            this.lblName.Size = new System.Drawing.Size(140, 24);
+            this.lblName.TabIndex = 6;
+            this.lblName.Text = "Teacher :";
+            this.lblName.Font = new System.Drawing.Font("Arial", 10F, System.Drawing.FontStyle.Bold);
+            this.txtName.Location = new System.Drawing.Point(380, 300);
+            this.txtName.Name = "txtName";
+            this.txtName.Size = new System.Drawing.Size(240, 24);
+            this.txtName.TabIndex = 7;
+            this.lblDesignation.Location = new System.Drawing.Point(240, 340);
+            this.lblDesignation.Name = "lblDesignation";
+            this.lblDesignation.Size = new System.Drawing.Size(140, 24);
+            this.lblDesignation.TabIndex = 8;
+            this.lblDesignation.Text = "Designation :";
+            this.lblDesignation.Font = new System.Drawing.Font("Arial", 10F, System.Drawing.FontStyle.Bold);
+            this.txtDesignation.Location = new System.Drawing.Point(380, 340);
+            this.txtDesignation.Name = "txtDesignation";
+            this.txtDesignation.Size = new System.Drawing.Size(240, 24);
+            this.txtDesignation.TabIndex = 9;
+            this.lblGender.Location = new System.Drawing.Point(240, 380);
+            this.lblGender.Name = "lblGender";
+            this.lblGender.Size = new System.Drawing.Size(140, 24);
+            this.lblGender.TabIndex = 10;
+            this.lblGender.Text = "Gender :";
+            this.lblGender.Font = new System.Drawing.Font("Arial", 10F, System.Drawing.FontStyle.Bold);
+            this.cmbGender.Location = new System.Drawing.Point(380, 380);
+            this.cmbGender.Name = "cmbGender";
+            this.cmbGender.Size = new System.Drawing.Size(240, 24);
+            this.cmbGender.TabIndex = 11;
+            this.cmbGender.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.cmbGender.Items.AddRange(new object[] { "Male", "Female" });
+            this.lblPhone.Location = new System.Drawing.Point(680, 260);
+            this.lblPhone.Name = "lblPhone";
+            this.lblPhone.Size = new System.Drawing.Size(120, 24);
+            this.lblPhone.TabIndex = 12;
+            this.lblPhone.Text = "Contact :";
+            this.lblPhone.Font = new System.Drawing.Font("Arial", 10F, System.Drawing.FontStyle.Bold);
+            this.txtPhone.Location = new System.Drawing.Point(800, 260);
+            this.txtPhone.Name = "txtPhone";
+            this.txtPhone.Size = new System.Drawing.Size(240, 24);
+            this.txtPhone.TabIndex = 13;
+            this.lblEmail.Location = new System.Drawing.Point(680, 300);
+            this.lblEmail.Name = "lblEmail";
+            this.lblEmail.Size = new System.Drawing.Size(120, 24);
+            this.lblEmail.TabIndex = 14;
+            this.lblEmail.Text = "EMAIL :";
+            this.lblEmail.Font = new System.Drawing.Font("Arial", 10F, System.Drawing.FontStyle.Bold);
+            this.txtEmail.Location = new System.Drawing.Point(800, 300);
+            this.txtEmail.Name = "txtEmail";
+            this.txtEmail.Size = new System.Drawing.Size(240, 24);
+            this.txtEmail.TabIndex = 15;
+            this.lblDepartment.Location = new System.Drawing.Point(680, 340);
+            this.lblDepartment.Name = "lblDepartment";
+            this.lblDepartment.Size = new System.Drawing.Size(120, 24);
+            this.lblDepartment.TabIndex = 16;
+            this.lblDepartment.Text = "Department :";
+            this.lblDepartment.Font = new System.Drawing.Font("Arial", 10F, System.Drawing.FontStyle.Bold);
+            this.cmbDepartment.Location = new System.Drawing.Point(800, 340);
+            this.cmbDepartment.Name = "cmbDepartment";
+            this.cmbDepartment.Size = new System.Drawing.Size(240, 24);
+            this.cmbDepartment.TabIndex = 17;
+            this.cmbDepartment.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.btnEdit.Location = new System.Drawing.Point(575, 440);
+            this.btnEdit.Name = "btnEdit";
+            this.btnEdit.Size = new System.Drawing.Size(130, 36);
+            this.btnEdit.TabIndex = 18;
+            this.btnEdit.Text = "EDIT PROFILE";
+            this.btnEdit.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold);
+            this.btnEdit.BackColor = System.Drawing.Color.FromArgb(240, 115, 128);
+            this.btnEdit.ForeColor = System.Drawing.Color.FromArgb(0, 0, 0);
+            this.btnEdit.UseVisualStyleBackColor = false;
+            this.btnEdit.Click += new System.EventHandler(this.btnEdit_Click);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.AutoScroll = true;
+            this.BackColor = System.Drawing.Color.FromArgb(176, 64, 204);
+            this.ClientSize = new System.Drawing.Size(1280, 720);
+            this.Controls.Add(this.btnBack);
+            this.Controls.Add(this.lblTitle);
+            this.Controls.Add(this.picPhoto);
+            this.Controls.Add(this.btnPicture);
+            this.Controls.Add(this.lblTeacherID);
+            this.Controls.Add(this.txtTeacherID);
+            this.Controls.Add(this.lblName);
+            this.Controls.Add(this.txtName);
+            this.Controls.Add(this.lblDesignation);
+            this.Controls.Add(this.txtDesignation);
+            this.Controls.Add(this.lblGender);
+            this.Controls.Add(this.cmbGender);
+            this.Controls.Add(this.lblPhone);
+            this.Controls.Add(this.txtPhone);
+            this.Controls.Add(this.lblEmail);
+            this.Controls.Add(this.txtEmail);
+            this.Controls.Add(this.lblDepartment);
+            this.Controls.Add(this.cmbDepartment);
+            this.Controls.Add(this.btnEdit);
+            this.Name = "PersonalInfoForm";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
+            this.Text = "Personal Information";
+            ((System.ComponentModel.ISupportInitialize)(this.picPhoto)).EndInit();
+            this.ResumeLayout(false);
+            this.PerformLayout();
+        }
+
+        #endregion
+
+        private System.Windows.Forms.Button btnBack;
+        private System.Windows.Forms.Label lblTitle;
+        private System.Windows.Forms.PictureBox picPhoto;
+        private System.Windows.Forms.Button btnPicture;
+        private System.Windows.Forms.Label lblTeacherID;
+        private System.Windows.Forms.TextBox txtTeacherID;
+        private System.Windows.Forms.Label lblName;
+        private System.Windows.Forms.TextBox txtName;
+        private System.Windows.Forms.Label lblDesignation;
+        private System.Windows.Forms.TextBox txtDesignation;
+        private System.Windows.Forms.Label lblGender;
+        private System.Windows.Forms.ComboBox cmbGender;
+        private System.Windows.Forms.Label lblPhone;
+        private System.Windows.Forms.TextBox txtPhone;
+        private System.Windows.Forms.Label lblEmail;
+        private System.Windows.Forms.TextBox txtEmail;
+        private System.Windows.Forms.Label lblDepartment;
+        private System.Windows.Forms.ComboBox cmbDepartment;
+        private System.Windows.Forms.Button btnEdit;
+    }
+}
